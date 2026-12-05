@@ -31,12 +31,14 @@ Related preprints and publications are available on my [Google Scholar](https://
 
 **Qgorithm** is my educational project on quantum computing, quantum machine learning, and optimization. On the Qgorithm channels I publish lecture videos and tutorials that explain the ideas behind quantum algorithms and show how to implement them in code, from the fundamentals to research-level topics.
 
-You can find Qgorithm in two places:
-- **YouTube:** lectures and tutorials in English
-- **Aparat:** lessons in Persian, plus the structured courses on Maktabkhooneh
+You can find Qgorithm in three places:
+- **[YouTube](https://www.youtube.com/@qgorithm):** lectures and tutorials in English
+- **[Aparat](https://www.aparat.com/Qgorithm):** lessons in Persian
+- **[Maktabkhooneh](https://maktabkhooneh.org/teacher/%D8%B9%D9%85%D8%A7%D8%AF-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%81%D8%B1%D8%AF-%D8%A8%D9%88%D8%B3%D8%A7%D8%B1%DB%8C/):** structured Persian online courses
+
 <div dir="rtl">
 
-در حال حاضر دوره‌های طراحی‌شده برای علاقه‌مندان فارسی‌زبان به محاسبات کوانتومی در وب‌سایت مکتب‌خونه عبارتند از:
+در حال حاضر دوره‌های طراحی‌شده برای علاقه‌مندان فارسی‌زبان به محاسبات کوانتومی در وب‌سایت [مکتب‌خونه](https://maktabkhooneh.org/teacher/%D8%B9%D9%85%D8%A7%D8%AF-%D8%B1%D8%B6%D8%A7%DB%8C%DB%8C-%D9%81%D8%B1%D8%AF-%D8%A8%D9%88%D8%B3%D8%A7%D8%B1%DB%8C/) عبارتند از:
 - محاسبات کوانتومی با برنامه‌نویسی Qiskit: از پایه تا تسلط
 - یادگیری ماشین کوانتومی با استفاده از نرم‌افزار Qiskit
 
@@ -44,7 +46,6 @@ You can find Qgorithm in two places:
 - [Online Course Repository](https://github.com/emad-boosari/Online-Course)
 
 </div>
-
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/)
