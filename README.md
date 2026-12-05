@@ -46,6 +46,8 @@ You can find Qgorithm in three places:
 - [Online Course Repository](https://github.com/emad-boosari/Online-Course)
 
 </div>
+
+
 ## 🌐 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/)
