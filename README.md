@@ -29,10 +29,11 @@ Related preprints and publications are available on my [Google Scholar](https://
   <img src="Qgorithm_wordmark_dark.png" alt="Qgorithm Logo" width="400" />
 </p>
 
-I share educational content on quantum computing and quantum programming across multiple platforms:
-- **English:** Video tutorials and lectures on quantum computing topics are available on my [YouTube](https://www.youtube.com/@qgorithm) channel.
-- **Persian (فارسی):** Dedicated video lessons for Persian-speaking learners are available on my [Aparat](https://www.aparat.com/Qgorithm) channel, along with two structured online courses on **Maktabkhooneh**.
+**Qgorithm** is my educational project on quantum computing, quantum machine learning, and optimization. On the Qgorithm channels I publish lecture videos and tutorials that explain the ideas behind quantum algorithms and show how to implement them in code, from the fundamentals to research-level topics.
 
+You can find Qgorithm in two places:
+- **YouTube:** lectures and tutorials in English
+- **Aparat:** lessons in Persian, plus the structured courses on Maktabkhooneh
 <div dir="rtl">
 
 در حال حاضر دوره‌های طراحی‌شده برای علاقه‌مندان فارسی‌زبان به محاسبات کوانتومی در وب‌سایت مکتب‌خونه عبارتند از:
