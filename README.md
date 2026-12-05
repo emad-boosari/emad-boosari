@@ -31,3 +31,13 @@ Related preprints and publications are available on my [Google Scholar](https://
 - [📸 Instagram](https://www.instagram.com/qgorithm/)
 - [▶️ Youtube](https://www.youtube.com/@qgorithm)
 - [🎥 Aparat](https://www.aparat.com/Qgorithm)
+
+
+## 🎓 Online Teaching
+
+در حال حاضر مباحث طراحی شده برای علاقمندان به محاسبات کوانتومی در وب‌سایت مکتب‌خونه عبارتند از:
+- محاسبات کوانتومی با برنامه‌نویسی Qiskit: از پایه تا تسلط
+- یادگیری ماشین کوانتومی با استفاده از نرم‌افزار Qiskit
+
+اگر شما علاقمند به یادگیری عملی این مباحث و دسترسی به کدها و منابع تکمیلی هستید، به ریپازیتوری مربوط مراجعه کنید:
+- [Online Course Repository](https://github.com/emad-boosari/Online-Course)
