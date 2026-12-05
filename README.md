@@ -24,6 +24,23 @@ In particular, I am interested in:
 
 Related preprints and publications are available on my [Google Scholar](https://scholar.google.com/citations?user=QLpfQ0EAAAAJ&hl=en) profile.
 
+## 🎓 Online Teaching & Educational Content
+
+I share educational content on quantum computing and quantum programming across multiple platforms:
+- **English:** Video tutorials and lectures on quantum computing topics are available on my [YouTube](https://www.youtube.com/@qgorithm) channel.
+- **Persian (فارسی):** Dedicated video lessons for Persian-speaking learners are available on my [Aparat](https://www.aparat.com/Qgorithm) channel, along with two structured online courses on **Maktabkhooneh**.
+
+<div dir="rtl">
+
+در حال حاضر دوره‌های طراحی‌شده برای علاقه‌مندان فارسی‌زبان به محاسبات کوانتومی در وب‌سایت مکتب‌خونه عبارتند از:
+- محاسبات کوانتومی با برنامه‌نویسی Qiskit: از پایه تا تسلط
+- یادگیری ماشین کوانتومی با استفاده از نرم‌افزار Qiskit
+
+اگر به یادگیری عملی این مباحث و دسترسی به کدها، نوت‌بوک‌ها و منابع تکمیلی علاقه‌مند هستید، می‌توانید از طریق ریپازیتوری زیر مسیر یادگیری را دنبال کنید:
+- [Online Course Repository](https://github.com/emad-boosari/Online-Course)
+
+</div>
+
 ## 🌐 Connect With Me
 
 - [💼 LinkedIn](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/)
@@ -31,13 +48,3 @@ Related preprints and publications are available on my [Google Scholar](https://
 - [📸 Instagram](https://www.instagram.com/qgorithm/)
 - [▶️ Youtube](https://www.youtube.com/@qgorithm)
 - [🎥 Aparat](https://www.aparat.com/Qgorithm)
-
-
-## 🎓 Online Teaching
-
-در حال حاضر مباحث طراحی شده برای علاقمندان به محاسبات کوانتومی در وب‌سایت مکتب‌خونه عبارتند از:
-- محاسبات کوانتومی با برنامه‌نویسی Qiskit: از پایه تا تسلط
-- یادگیری ماشین کوانتومی با استفاده از نرم‌افزار Qiskit
-
-اگر شما علاقمند به یادگیری عملی این مباحث و دسترسی به کدها و منابع تکمیلی هستید، به ریپازیتوری مربوط مراجعه کنید:
-- [Online Course Repository](https://github.com/emad-boosari/Online-Course)
