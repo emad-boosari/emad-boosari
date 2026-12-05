@@ -43,8 +43,9 @@ I share educational content on quantum computing and quantum programming across 
 
 ## 🌐 Connect With Me
 
-- [💼 LinkedIn](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/)
-- [🎓 ResearchGate](https://www.researchgate.net/profile/Emad-Rezaei-Fard-Boosari?ev=hdr_xprf)
-- [📸 Instagram](https://www.instagram.com/qgorithm/)
-- [▶️ Youtube](https://www.youtube.com/@qgorithm)
-- [🎥 Aparat](https://www.aparat.com/Qgorithm)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Emad-Rezaei-Fard-Boosari?ev=hdr_xprf)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=for-the-badge&logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=QLpfQ0EAAAAJ&hl=en)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/qgorithm/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@qgorithm)
+[![Aparat](https://img.shields.io/badge/Aparat-ED145B?style=for-the-badge&logo=aparat&logoColor=white)](https://www.aparat.com/Qgorithm)
