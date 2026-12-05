@@ -25,7 +25,7 @@ In particular, I am interested in:
 Related preprints and publications are available on my [Google Scholar](https://scholar.google.com/citations?user=QLpfQ0EAAAAJ&hl=en) profile.
 
 ## 🎓 Online Teaching & Educational Content
-<img src="Qgorithm_wordmark_dark.png" alt="Qgorithm Logo" width="300" align="right" />
+<img src="Qgorithm_wordmark_dark.png" alt="Qgorithm Logo" width="400" align="left" />
 
 I share educational content on quantum computing and quantum programming across multiple platforms:
 - **English:** Video tutorials and lectures on quantum computing topics are available on my [YouTube](https://www.youtube.com/@qgorithm) channel.
