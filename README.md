@@ -30,6 +30,7 @@ Related preprints and publications are available on my [Google Scholar](https://
 - [ResearchGate](https://www.researchgate.net/profile/Emad-Rezaei-Fard-Boosari?ev=hdr_xprf)
 - [Instagram](https://www.instagram.com/qgorithm/)
 - [Youtube](https://www.youtube.com/@qgorithm)
+- [Aparat](https://www.aparat.com/Qgorithm)
 
 
 
