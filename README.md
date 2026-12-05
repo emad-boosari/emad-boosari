@@ -25,6 +25,11 @@ In particular, I am interested in:
 Related preprints and publications are available on my [Google Scholar](https://scholar.google.com/citations?user=QLpfQ0EAAAAJ&hl=en) profile.
 
 ## 🎓 Online Teaching & Educational Content
+<img src="Qgorithm_wordmark_dark.png" alt="Qgorithm Logo" width="110" align="right" />
+
+I share educational content on quantum computing and quantum programming across multiple platforms:
+- **English:** Video tutorials and lectures on quantum computing topics are available on my [YouTube](https://www.youtube.com/@qgorithm) channel.
+- **Persian (فارسی):** Dedicated video lessons for Persian-speaking learners are available on my [Aparat](https://www.aparat.com/Qgorithm) channel, along with two structured online courses on **Maktabkhooneh**.
 
 I share educational content on quantum computing and quantum programming across multiple platforms:
 - **English:** Video tutorials and lectures on quantum computing topics are available on my [YouTube](https://www.youtube.com/@qgorithm) channel.
