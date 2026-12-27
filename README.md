@@ -24,6 +24,7 @@ How can we load a classical image or signal into a quantum computer using fewer 
 **Quantum computing** · Qiskit · Qibo · PennyLane · Classiq<br>
 **Scientific computing and machine learning** · Jupyter · TensorFlow · Knet · AutoGrad.jl · OpenCV
 
+- **[JQPIE · JPEG-inspired Quantum Probability Image Encoding](https://github.com/emad-boosari/hybrid-Quantum-Image-preparation-via-JPEG-Compression)** · Prepare grayscale images on quantum circuits using blockwise DCT compression. Explore the Qiskit notebooks and reproduce the 165-image benchmark.
 - **[Hybrid Quantum State Preparation](https://github.com/emad-boosari/ds-qsp)** · Combine classical compression with quantum decompression to prepare quantum states.
 - **[Julia Machine Learning Labs](https://github.com/emad-boosari/Julia-Machine-Learning-Labs)** · Build a neural network from scratch, check its gradients, then explore AutoGrad and Knet.
 - **[Quantum Wavelet Transform](https://github.com/emad-boosari/Quantum_Wavelet_Transform)** · Explore wavelet transforms in quantum circuits.
