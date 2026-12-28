@@ -2,6 +2,8 @@
 
 **Theoretical physicist · Quantum computing researcher · Educator** &nbsp; (he/him)
 
+![Profile views](https://komarev.com/ghpvc/?username=emad-boosari&label=Profile%20views&color=475569&style=flat)
+
 How can we load a classical image or signal into a quantum computer using fewer resources? I study how the way we represent data affects the quantum circuits we need. My work brings together quantum algorithms, signal processing, and machine learning.
 
 [Google Scholar](https://scholar.google.com/citations?user=QLpfQ0EAAAAJ&hl=en) · [LinkedIn](https://www.linkedin.com/in/emad-rezaei-fard-boosari-5432a898/) · [Qgorithm](https://www.youtube.com/@qgorithm)
