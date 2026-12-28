@@ -1,4 +1,4 @@
-![Profile views](https://komarev.com/ghpvc/?username=emad-boosari&label=Profile%20views&color=475569&style=flat)
+![Profile views](https://komarev.com/ghpvc/?username=emad-boosari&label=Profile%20views&color=475569&style=for-the-badge)
 
 # Emad Rezaei Fard Boosari
 
